@@ -1,21 +1,20 @@
-
 <div align="center">
 
-# 🚀 100 Days of DevOps
+# 🚀 100 Days of DevOps Challenge [KodeKloud]
 
-**Building practical Cloud and DevOps skills through hands-on Linux administration and infrastructure tasks.**
+![Stars](https://img.shields.io/github/stars/nish1ha-ux/100-Days-Of-DevOps-Journey?style=flat-square)
+![Forks](https://img.shields.io/github/forks/nish1ha-ux/100-Days-Of-DevOps-Journey?style=flat-square)
+![Issues](https://img.shields.io/github/issues/nish1ha-ux/100-Days-Of-DevOps-Journey?style=flat-square)
+
+**My hands-on path into Cloud and DevOps, one lab at a time.**
 
 ![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white) ![CentOS](https://img.shields.io/badge/CentOS-262577?style=for-the-badge&logo=centos&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-![Progress](https://img.shields.io/badge/Progress-6%2F100_days-2ea44f?style=for-the-badge)
-
 </div>
 
----
+This repository records my solutions and notes for KodeKloud’s 100 Days of DevOps Challenge.
 
-This repository documents my progress through KodeKloud’s **100 Days of DevOps** challenge. Each entry records the work behind a task: the commands used, how the result was verified and what I learned.
-
-## 🛠️ Skills Practised So Far
+## 💪 Skills Practised So Far
 
 | Area | Hands-on work |
 |---|---|
@@ -24,53 +23,80 @@ This repository documents my progress through KodeKloud’s **100 Days of DevOps
 | ⚙️ **Automation** | Scheduling jobs with cron and `crond` |
 | 🧰 **Tools** | CentOS, Bash, SSH, Vim, Git, GitHub |
 
-## 📅 Challenge Log
+## 🎯 What I’m Working Through
 
-| Day | Task | Focus | Status |
+- 🐧 **Linux Administration:** users, SSH, permissions, security
+- 🌿 **Version Control:** Git workflows, branching, hooks
+- 🐳 **Containers:** Docker and Docker Compose
+- ☸️ **Kubernetes:** pods, deployments, volumes
+- 🔄 **CI/CD and Automation:** Jenkins, Ansible
+- 🏗️ **Infrastructure as Code:** Terraform
+
+## 🚀 Quick Start
+
+1. Begin with [Day 001](days/001.md).
+2. Follow the days in order.
+3. Try each task yourself before reading my notes.
+
+## 📊 Challenge Progress
+
+![Progress](https://img.shields.io/badge/Progress-6%25-2ea44f?style=for-the-badge)
+
+**6 of 100 days completed**
+
+## 🧩 Learning Modules
+
+| Module | Days | Topics | Status |
+|---|:---:|---|:---:|
+| Linux Fundamentals | 1–20 | Users, SSH, scripting, networking | 🔄 In progress |
+| Version Control | 21–34 | Git workflows, branching, hooks | ⏳ Pending |
+| Containerization | 35–47 | Docker, Compose, networking | ⏳ Pending |
+| Kubernetes | 48–67 | Pods, deployments, volumes | ⏳ Pending |
+| CI/CD, IaC, Automation | 68–100 | Jenkins, Ansible, Terraform | ⏳ Pending |
+
+## 📅 Daily Challenges
+
+| Day | Challenge | Topics | Solution |
 |:---:|---|---|:---:|
-| [001](days/001.md) | Create a user with a non-interactive shell | User management | ✅ |
-| [002](days/002.md) | Create a temporary user with an expiry date | User management | ✅ |
-| [003](days/003.md) | Disable direct SSH root login | SSH security | ✅ |
-| [004](days/004.md) | Grant execute permissions to a script | File permissions | ✅ |
-| [005](days/005.md) | Install and configure SELinux | Server security | ✅ |
-| [006](days/006.md) | Set up a cron job | Automation | ✅ |
+| 001 | Linux User Setup with Non-interactive Shell | Linux, Users | ✅ [Solution](days/001.md) |
+| 002 | Temporary User Setup with Expiry Date | Linux, Users | ✅ [Solution](days/002.md) |
+| 003 | Secure SSH Root Access | Linux, SSH, Security | ✅ [Solution](days/003.md) |
+| 004 | Script Execute Permissions | Linux, Permissions | ✅ [Solution](days/004.md) |
+| 005 | Install and Configure SELinux | Linux, Security | ✅ [Solution](days/005.md) |
+| 006 | Set Up a Cron Job | Linux, Automation | ✅ [Solution](days/006.md) |
 
-## 📚 Documentation Approach
+## 🛠️ Technologies Used So Far
 
-1. **Objective:** what the task requires
-2. **Implementation:** commands and steps performed
-3. **Troubleshooting:** errors encountered and how they were resolved
-4. **Verification:** commands and output confirming completion
-5. **Key learnings:** concepts taken from the task
+- **Operating system:** Linux (CentOS)
+- **Shell and editor:** Bash, Vim
+- **Security and access:** SSH, SELinux, file permissions
+- **Automation:** cron, `crond`
+- **Version control:** Git, GitHub
 
-## 🗺️ Roadmap
+## 🗺️ Learning Path
 
-Upcoming areas of focus:
+1. **Now:** Linux fundamentals
+2. **Next:** Git, then Docker
+3. **Later:** Kubernetes, Jenkins, Ansible, Terraform
 
-- 🐳 **Containers:** Docker
-- ☁️ **Cloud:** AWS
-- 🔄 **Delivery and automation:** CI/CD and infrastructure automation
+## 📚 Resources
 
-## 📁 Repository Structure
+- [Docker Documentation](https://docs.docker.com/)
+- [Kubernetes Documentation](https://kubernetes.io/docs/)
+- [Git Documentation](https://git-scm.com/doc)
+- [Linux Command Reference](https://man7.org/linux/man-pages/)
 
-```text
-100-Days-Of-DevOps-Journey/
-├── .github/
-├── .githooks/
-├── .ansible/
-├── days/          # One Markdown file per completed day
-├── .gitignore
-└── README.md
-```
+## 🔗 Connect With Me
 
-## 🎯 Goal
-
-To complete all 100 days and build a strong, practical foundation for a career in Cloud and DevOps engineering.
+- **GitHub:** [@nish1ha-ux](https://github.com/nish1ha-ux)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/nishtha-bhushan-30622726b)
 
 ---
 
 <div align="center">
 
 ⭐ **Day by day. Command by command.**
+
+⭐ **If you find these notes useful, consider starring the repository.**
 
 </div>
